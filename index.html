@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daily Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Fullscreen Image Modal -->
+<div id="imageModal" style="
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+">
+  <img id="modalImg" style="max-width:90%; max-height:90%; border-radius:10px;">
+</div>
+<body>
+
+<div class="container">
+  <h1>📝 Daily Journal</h1>
+
+  <textarea id="note" placeholder="Write your thoughts..."></textarea>
+
+  <button onclick="startVoice()">🎤 Start Voice</button>
+
+  <input type="file" id="imageInput" accept="image/*">
+
+  <!-- Image Preview -->
+  <img id="preview" style= display:none; width:100%; margin-top:10px; border-radius:10px; />
+
+  <button onclick="saveNote()">Save Note</button>
+
+  <h2>My Entries</h2>
+  <div id="entries"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
